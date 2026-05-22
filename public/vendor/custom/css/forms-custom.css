@@ -1,0 +1,650 @@
+.personal-form-card {
+    background: #f8f9fb;
+    border-radius: 22px;
+    padding: 28px 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.10);
+}
+
+.personal-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 22px;
+}
+
+.personal-form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.personal-form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.personal-form-group label {
+    font-size: 14px;
+    font-weight: 700;
+    color: #14213d;
+    margin-bottom: 8px;
+}
+
+.personal-form-input {
+    width: 100%;
+    min-height: 48px;
+    border: 1px solid #d7dce3;
+    border-radius: 999px;
+    background: #eef1f5;
+    padding: 0 16px;
+    font-size: 15px;
+    color: #1f2937;
+    transition: all .2s ease;
+}
+
+.personal-form-input[type="file"] {
+    border-radius: 16px;
+    padding: 10px 14px;
+    min-height: auto;
+}
+
+.personal-form-input:focus {
+    outline: none;
+    background: #fff;
+    border-color: #1d4f91;
+    box-shadow: 0 0 0 4px rgba(29, 79, 145, 0.12);
+}
+
+.personal-form-input.is-invalid {
+    border-color: #dc3545;
+    background: #fff5f5;
+}
+
+.personal-form-error {
+    color: #dc3545;
+    font-size: 13px;
+    margin-top: 6px;
+    padding-left: 6px;
+}
+
+.personal-form-actions {
+    margin-top: 26px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn-personal-primary {
+    border: none;
+    border-radius: 999px;
+    padding: 12px 28px;
+    min-width: 170px;
+    background: linear-gradient(180deg, #124792 0%, #0c3470 100%);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(12, 52, 112, 0.25);
+    transition: transform .2s ease, box-shadow .2s ease;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn-personal-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 22px rgba(12, 52, 112, 0.30);
+    color: #fff;
+    text-decoration: none;
+}
+
+.btn-personal-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    padding: 12px 11px;
+    min-width: 100px;
+    background: #e9edf3;
+    color: #1f2937;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+    transition: all .2s ease;
+}
+
+.btn-personal-secondary:hover {
+    background: #dce3eb;
+    color: #111827;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .personal-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .personal-form-group.full-width {
+        grid-column: auto;
+    }
+
+    .personal-form-card {
+        padding: 22px 18px;
+    }
+}
+
+.mb-4 {
+    margin-bottom: 1.5rem;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* ALERTAS */
+.personal-alert {
+    border-radius: 14px;
+    padding: 14px 18px;
+    margin-bottom: 18px;
+    font-weight: 600;
+}
+
+.personal-alert-success {
+    background: #eaf7ee;
+    color: #1f6b3b;
+    border: 1px solid #b9e2c7;
+}
+
+.personal-alert-danger {
+    background: #fff0f0;
+    color: #a12828;
+    border: 1px solid #f0c2c2;
+}
+
+/* TABLA */
+.personal-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.personal-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 900px;
+}
+
+.personal-table thead th {
+    background: #123d7a;
+    color: #fff;
+    padding: 14px 12px;
+    font-size: 14px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.personal-table tbody td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #e5e7eb;
+    color: #1f2937;
+    background: #fff;
+    vertical-align: middle;
+}
+
+.personal-table tbody tr:hover td {
+    background: #f8fbff;
+}
+
+.personal-table-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.personal-table-actions form {
+    margin: 0;
+}
+
+/* BOTONES EXTRA */
+.btn-personal-info,
+.btn-personal-warning,
+.btn-personal-danger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 999px;
+    padding: 10px 16px;
+    min-width: 90px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+.btn-personal-info {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.btn-personal-info:hover {
+    background: #bfdbfe;
+    color: #1e40af;
+    text-decoration: none;
+}
+
+.btn-personal-warning {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.btn-personal-warning:hover {
+    background: #fde68a;
+    color: #92400e;
+    text-decoration: none;
+}
+
+.btn-personal-danger {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.btn-personal-danger:hover {
+    background: #fecaca;
+    color: #991b1b;
+}
+
+/* =========================================================
+   SHOW - DETALLE DE PERSONAL
+========================================================= */
+
+.personal-tabs-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 0;
+    margin-bottom: 18px;
+    overflow: hidden;
+    border: 1px solid #dbe3ea;
+}
+
+.personal-top-tabs {
+    border-bottom: 1px solid #dbe3ea;
+    padding: 0 0 0 0;
+    margin: 0;
+}
+
+.personal-top-tabs .nav-link {
+    border: none !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    color: #163968 !important;
+    font-weight: 600;
+    padding: 14px 20px;
+    margin: 0;
+    transition: all 0.2s ease-in-out;
+}
+
+.personal-top-tabs .nav-link:hover {
+    color: #0b5ed7 !important;
+    background: rgba(22, 57, 104, 0.04) !important;
+}
+
+.personal-top-tabs .nav-link.active {
+    color: #111827 !important;
+    background: #ffffff !important;
+    border-bottom: 3px solid #27d3df !important;
+}
+
+.personal-action-bar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.personal-detail-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+    
+    align-items: start;
+}
+
+.personal-detail-card {
+    background: #ffffff;
+    border-radius: 14px;
+    border: 1px solid #dbe3ea;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.personal-detail-card-full {
+    width: 100%;
+}
+
+.personal-detail-card-header {
+    padding: 18px 22px 10px 22px;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+    color: #18212f;
+    text-transform: uppercase;
+    border-bottom: 1px solid #edf2f7;
+    background: #ffffff;
+}
+
+.personal-detail-card-body {
+    padding: 16px 20px;
+    flex: 1;
+    background: #ffffff;
+}
+
+.personal-info-main {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    gap: 16px;
+    align-items: start;
+}
+
+.personal-photo-section {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.personal-detail-photo {
+    width: 120px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid #d6dde6;
+    background: #f8fafc;
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+}
+
+.personal-detail-photo-placeholder {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #6b7280;
+    font-weight: 600;
+}
+
+.personal-data-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.personal-fullname {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    line-height: 1.1;
+    font-weight: 780;
+    color: #0f172a;
+    text-transform: uppercase;
+}
+
+.personal-data-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.personal-data-row {
+    font-size: 0.88rem;
+    line-height: 1.3;
+}
+
+.personal-data-label {
+    font-weight: 700;
+    color: #374151;
+    margin-right: 5px;
+}
+
+.personal-data-value {
+    color: #374151;
+    font-weight: 500;
+}
+
+.personal-empty-text {
+    font-size: 0.98rem;
+    color: #6b7280;
+}
+
+.personal-edit-icon {
+    color: #9ca3af; /* gris suave */
+    font-size: 0.8rem;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+.personal-edit-icon:hover {
+    color: #0b3a6f; /* azul institucional */
+    transform: scale(1.1);
+}
+
+/* BOTONES DE TABLAS ACCIONES */
+.personal-table-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    flex-wrap: nowrap;
+}
+
+.personal-table-actions .delete-personal-form {
+    margin: 0;
+    display: inline-flex;
+    align-items: center;
+}
+
+.personal-table-actions .action-icon,
+.personal-table-actions button.action-icon {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    padding: 0 !important;
+    margin: 0;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    color: #9ca3af !important;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    vertical-align: middle;
+}
+
+.personal-table-actions .action-icon:hover,
+.personal-table-actions button.action-icon:hover {
+    background: rgba(15, 23, 42, 0.06) !important;
+    color: #0b3a6f !important;
+    transform: scale(1.05);
+}
+
+.personal-table-actions .action-delete:hover,
+.personal-table-actions button.action-delete:hover {
+    color: #dc2626 !important;
+    background: rgba(220, 38, 38, 0.08) !important;
+}
+
+.personal-table-actions .action-icon:focus,
+.personal-table-actions .action-icon:active,
+.personal-table-actions button.action-icon:focus,
+.personal-table-actions button.action-icon:active {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+    .personal-detail-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .personal-info-main {
+        grid-template-columns: 1fr;
+    }
+
+    .personal-photo-section {
+        justify-content: flex-start;
+    }
+
+    .personal-fullname {
+        font-size: 1.45rem;
+    }
+
+    .personal-detail-card-header {
+        font-size: 1rem;
+    }
+}
+/* BOTONES PERSONAL FAMILIAR */
+.personal-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+.personal-table th,
+.personal-table td {
+    vertical-align: middle;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.personal-table-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+.personal-delete-form {
+    margin: 0;
+    display: inline-block;
+}
+
+.btn-personal-info,
+.btn-personal-warning,
+.btn-personal-danger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-personal-info {
+    background-color: #e7f1ff;
+    color: #0d6efd;
+}
+
+.btn-personal-info:hover {
+    background-color: #d7e8ff;
+    color: #0a58ca;
+}
+
+.btn-personal-warning {
+    background-color: #fff4db;
+    color: #b78103;
+}
+
+.btn-personal-warning:hover {
+    background-color: #ffe8b3;
+    color: #946200;
+}
+
+.btn-personal-danger {
+    background-color: #fdeaea;
+    color: #c0392b;
+}
+
+.btn-personal-danger:hover {
+    background-color: #f9d6d5;
+    color: #962d22;
+}
+/* PARA OCULTAR INFORMACION PERSONAL */
+
+.personal-toggle-info-btn {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 6px;
+    background: #0d6efd;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.personal-toggle-info-btn:hover {
+    background: #0b5ed7;
+    transform: scale(1.05);
+}
+
+.personal-data-extra {
+    display: none;
+}
+
+.personal-detail-card.expanded .personal-data-extra {
+    display: flex;
+}
+
+.personal-detail-card {
+    transition: all 0.3s ease;
+}
+
+.personal-detail-card.expanded {
+    transform: scale(1.01);
+}
+.action-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid #ccc;
+    background: #fff;
+    color: #333;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+.action-icon:hover {
+    background: #f0f0f0;
+    color: #000;
+}
+
+.action-delete {
+    border-color: #dc3545;
+    color: #dc3545;
+}
+
+.action-delete:hover {
+    background: #dc3545;
+    color: #fff;
+}
